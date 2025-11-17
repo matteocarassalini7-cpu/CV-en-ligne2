@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@font-face {
+    font-family: "Raleway";
+    src: url(../fonts/Raleway-Regular.woff);
+}
+*{
+    box-sizing: border-box;
+}
+/*bandeau du haut*/
+.header{
+    background-color: #17abb3;
+    color: #ffffff;
+    text-align: right;
+    padding: 10px 350px 0px 240px;
+    font-family: "Lato", sans-serif;
+}
+.header__photo{
+    float: left;
+    margin: 10px 40px 10px 0;
+}
+.header__photo img{
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    cursor: zoom-in;
+}
+
+/*Titre identité*/
+.header__identité h1{
+    font-size: 36px;
+    margin: 0 0 6px 0;
+}
+.header__identité h2{
+    font-size: 18px; 
+    margin: 0 0 18px 0;
+}
+/*Contact*/
+.header__contact{
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 40px;
+    row-gap: 1px;
+    justify-content: end;
+}
+.header__contact-item{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 15px;
+}
+.header__contact-item img{
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+}
+/* Structure pricnipale du coprs du CV */
+main,aside{
+    position: static;
+    display: block;
+    float: none;   
+}
+main{
+    float: right;
+    width: 65%;
+    padding: 30px;
+    font-family: "Raleway", sans-serif;
+}
+main h3{
+    color: #17abb3;
+    font-family: "Lato", sans-serif;
+    border-bottom: 2px solid #e3e3e3;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+main h4{
+    font-family: "Raleway", sans-serif;
+}
+.formations__date{
+    float: right;
+    color: #17abb3;
+    font-weight: normal;
+    margin-left: 5px;
+}
+.stages__date{
+    float: right;
+    color: #17abb3;
+    font-weight: normal;
+    margin-left: 5px;
+}
+.experience__date{
+    float: right;
+    color: #17abb3;
+    font-weight: normal;
+    margin-left: 5px;
+}
+.lieu{
+    font-style: italic;
+}
+h4{
+    position: relative;
+    display: block;
+}
+
+h4:hover,
+h4:hover+em{
+    background-color: #e3e3e3;
+}
+h4:hover::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #17abb3;
+}
+.aside{
+    float: left;
+    width: 30%;
+    padding: 20px 30px;
+    background-color: #f3f3f3;
+    min-height: 195vh;
+    box-sizing: border-box;
+}
+.aside section{
+    margin-bottom: 25px;
+}
+.aside__title{
+    color: #17abb3;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #e3e3e3;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+.aside__list{
+    list-style-type: square;
+    margin-left: 20px;
+    padding-left: 0;
+}
+.aside__item{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.aside__item img{
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    margin-left: 6px;
+}
+.aside__table{
+    width: 65%;
+    border-collapse: collapse;
+}
+.aside__table td{
+    padding: 5px 5px;
+    font-size: 15px;
+    white-space: nowrap;
+    flex: 1;
+}
+.aside__table tr{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.competences img{
+    width: 20px;
+    vertical-align: middle;
+    margin-left: 15px;
+}
+footer{
+    clear: both;
+}
+.footer{
+    background-color: #17abb3;
+    color: #ffffff;
+    padding: 15px 0;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+}
+.footer__maj{
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.footer__reseaux{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.footer__icone{
+    width: 28px;
+    vertical-align: middle;
+    margin: 0 15px;
+    filter: invert(1);
+}
+.footer__icone:hover{
+    opacity: 0.6;
+    cursor: pointer;
+}
